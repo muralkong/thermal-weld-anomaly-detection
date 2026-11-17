@@ -63,3 +63,9 @@ python app.py --input data/manifest.csv --components 5 --quantile 0.98 --output 
 ## 재현과 출처
 
 데모 데이터와 시각화는 이 저장소 코드가 고정 난수 시드로 생성합니다. 외부 이미지·회사 자료를 포함하지 않습니다. 코드 작성에는 AI 지원을 사용했으며, 실제 장비 실측 여부와 자동 검증 결과는 별도로 기록합니다. NumPy API 참조: https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/thermal-weld-anomaly-detection/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/thermal-weld-anomaly-detection/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `thermal-weld-anomaly-detection-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.
